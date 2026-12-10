@@ -1,0 +1,45 @@
+---
+image: /images/syongjhen-north-gate.webp
+imageAlt: "雄鎮北門實景"
+name: "雄鎮北門"
+summary: "港口北岸的清代砲臺遺址，與旗後砲臺分守同一港口兩側。留意磚砌雉堞與門額的位置。"
+area: "gushan"
+address: "高雄市鼓山區蓮海路6號"
+walkTime: "從哨船街往蓮海路走，依古蹟指示找靠山側的磚門。"
+suggestedDuration: "15–25 分鐘"
+openingHours: "依現場古蹟通行公告"
+admission: "免費"
+operator:
+  name: "高雄市政府文化局"
+  url: "https://art-garden.khcc.gov.tw/files/original/news_attachment/2360990538688c5df6227e4.pdf#page=3"
+lastChecked: "2026-12-10"
+order: 23
+sources:
+  - name: "雄鎮北門｜參觀資訊"
+    url: "https://khh.travel/zh-tw/attractions/detail/1145/"
+faq:
+  - q: "從哪裡進入？"
+    a: "從哨船街往蓮海路走，依古蹟指示找靠山側的磚門。"
+  - q: "建議停留多久？"
+    a: "可先留 15–25 分鐘。"
+  - q: "什麼時候可以到訪？"
+    a: "依現場古蹟通行公告"
+  - q: "需要門票嗎？"
+    a: "免費。"
+  - q: "看完可以去哪裡？"
+    a: "可續往旗后砲台，兩站之間可依各頁交通資訊安排。"
+---
+
+## 到訪建議
+
+沿可通行步道參觀，注意石階及路面高差。
+
+## 拍照與觀察
+
+在入口外側拍門額與紅磚拱門，讓山壁留在背景。
+
+## 行程安排
+
+1. 從哨船街往蓮海路走，依古蹟指示找靠山側的磚門。
+2. 在雄鎮北門預留 15–25 分鐘，依照當日開放範圍遊覽。
+3. 可續往[旗后砲台](/attractions/cihou-fort/)，兩站之間可依各頁交通資訊安排。

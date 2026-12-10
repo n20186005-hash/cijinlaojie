@@ -5,7 +5,7 @@ import Pic from '../../components/Pic.astro';
 import PlaceFacts from '../../components/PlaceFacts.astro';
 import QuickAnswer from '../../components/QuickAnswer.astro';
 import SourceList from '../../components/SourceList.astro';
-import { abs } from '../../lib/seo';
+import { abs, faqPageJsonLd } from '../../lib/seo';
 
 export async function getStaticPaths() {
   const items = await getCollection('attractions', ({ data }) => !data.draft);
@@ -14,6 +14,9 @@ export async function getStaticPaths() {
 
 const { item } = Astro.props;
 const d = item.data;
+const mapQuery = new URLSearchParams({ api: '1', query: `${d.name} ${d.address ?? '高雄市'}` });
+if (d.mapPlaceId) mapQuery.set('query_place_id', d.mapPlaceId);
+const mapUrl = `https://www.google.com/maps/search/?${mapQuery}`;
 const { Content } = await render(item);
 
 const crumbs = [
@@ -22,6 +25,8 @@ const crumbs = [
   { name: d.name, href: `/attractions/${item.id}/` },
 ];
 
+const faqJsonLd = faqPageJsonLd(d.faq ?? []);
+
 const jsonLd = [
   {
     '@context': 'https://schema.org',
@@ -29,12 +34,15 @@ const jsonLd = [
     name: d.name,
     alternateName: d.englishName,
     description: d.summary,
-    image: abs(d.image),
+    url: abs(`/attractions/${item.id}/`),
+    hasMap: mapUrl,
+    ...(d.image && { image: abs(d.image) }),
     ...(d.address && { address: { '@type': 'PostalAddress', streetAddress: d.address, addressCountry: 'TW' } }),
     ...(d.latitude && d.longitude && { geo: { '@type': 'GeoCoordinates', latitude: d.latitude, longitude: d.longitude } }),
     ...(d.openingHours && { openingHours: d.openingHours }),
-    isAccessibleForFree: d.admission === '免費',
+    ...(d.admission === '免費' && { isAccessibleForFree: true }),
   },
+  ...(faqJsonLd ? [faqJsonLd] : []),
 ];
 ---
 <BaseLayout
@@ -49,21 +57,33 @@ const jsonLd = [
       <h1 class="text-3xl font-bold text-harbor-900">{d.name}</h1>
       {d.englishName && <p class="mt-1 text-sm font-semibold tracking-wide text-sea-500">{d.englishName}</p>}
       <p class="mt-3 text-lg text-ink-700 leading-relaxed">{d.summary}</p>
+      <div class="mt-3 flex flex-wrap gap-x-4 gap-y-2 text-sm text-ink-700">
+        {d.openingHours && <span>{d.openingHours}</span>}
+        {d.rating && <span>{d.rating.value.toFixed(1)} / 5（{d.rating.count.toLocaleString('zh-TW')} 則）</span>}
+        <a href={mapUrl} class="font-semibold text-sea-700 underline">查看景點位置</a>
+      </div>
     </header>
 
-    <Pic
+    {d.image && <Pic
       src={d.image}
-      alt={d.imageAlt}
+      alt={d.imageAlt ?? d.name}
       sizes="(max-width: 768px) 100vw, 768px"
       class="w-full rounded-xl object-cover aspect-[3/2] shadow-sm"
       eager
       aspect="3/2"
-    />
+    />}
 
     {d.quickAnswer && (
       <div class="mt-6">
         <QuickAnswer question={`${d.name}值得去嗎？`}>{d.quickAnswer}</QuickAnswer>
       </div>
+    )}
+
+    {d.operator && (
+      <section class="mt-6 rounded-xl border border-sand-200 bg-white p-4">
+        <h2 class="font-bold text-harbor-900">管理與營運</h2>
+        <a href={d.operator.url} class="mt-2 inline-block text-sea-700 underline">{d.operator.name}</a>
+      </section>
     )}
 
     <div class="mt-6">
@@ -84,11 +104,28 @@ const jsonLd = [
       <Content />
     </div>
 
+    {d.faq?.length && (
+      <section class="prose-cijin mt-8">
+        <h2>常見問題</h2>
+        {d.faq.map(({ q, a }) => (
+          <details class="border-b border-sand-200 py-3">
+            <summary class="cursor-pointer font-semibold">{q}</summary>
+            <p>{a}</p>
+          </details>
+        ))}
+      </section>
+    )}
+
+    <section class="prose-cijin mt-8">
+      <h2>遊客評價</h2>
+      {d.rating && <p>{d.rating.value.toFixed(1)} / 5（{d.rating.count.toLocaleString('zh-TW')} 則評價），來源為{d.rating.source}，資料日期 {d.rating.date}。</p>}
+      <a href={mapUrl}>前往 Google 地圖查看{d.name}的評價</a>
+    </section>
     <SourceList sources={d.sources} lastChecked={d.lastChecked} />
 
     <div class="mt-8 flex flex-wrap gap-3">
       <a href="/attractions/" class="text-sm font-semibold text-sea-700 hover:text-sea-500">← 所有旗津景點</a>
-      <a href="/map/" class="text-sm font-semibold text-sea-700 hover:text-sea-500">在地圖上查看 →</a>
+      <a href="/map/" class="text-sm font-semibold text-sea-700 hover:text-sea-500">旗津實用地圖 →</a>
     </div>
   </article>
 </BaseLayout>

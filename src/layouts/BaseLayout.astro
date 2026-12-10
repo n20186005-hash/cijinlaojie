@@ -14,7 +14,7 @@ interface Props {
   /** 麵包屑；首頁留空 */
   breadcrumbs?: Crumb[];
   /** 額外的 JSON-LD 物件（Article / TouristAttraction / Event 等） */
-  jsonLd?: Record<string, any>[];
+  jsonLd?: (Record<string, unknown> | null)[];
   /** 是否在標題後附加站名 */
   bareTitle?: boolean;
   articleType?: boolean;

@@ -18,6 +18,9 @@ accessibility: 上山步道有坡度與階梯，不適合嬰兒車與輪椅
 bestTime: 傍晚，可同時看夕陽與夜景
 nearby: 旗后砲台、星空隧道
 order: 2
+operator:
+  name: "交通部航港局"
+  url: "https://tcmb.culture.tw/zh-tw/detail?id=19851127000080&indexCode=BOCH_CountryCulture_11"
 lastChecked: 2026-07-24
 sources:
   - name: 高雄旅遊網

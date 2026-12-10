@@ -19,6 +19,15 @@ bestTime: 傍晚看夕陽最佳
 strollerFriendly: true
 nearby: 星空隧道、海岸公園、彩虹教堂
 order: 5
+mapPlaceId: ChIJlS0vU-kDbjQReWqIui-eNfI
+rating:
+  value: 4.5
+  count: 629
+  date: "2026-12-10"
+  source: Google 地圖
+operator:
+  name: "高雄市政府觀光局（水域遊憩管理）"
+  url: "https://admin.khh.travel/file/4247/"
 lastChecked: 2026-07-24
 sources:
   - name: 高雄旅遊網

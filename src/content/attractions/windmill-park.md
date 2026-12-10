@@ -19,6 +19,15 @@ bestTime: 傍晚看夕陽
 strollerFriendly: true
 nearby: 旗津海岸公園、海岸自行車道
 order: 7
+mapPlaceId: ChIJq6rqDu4DbjQRcVvduhiAYu4
+rating:
+  value: 4.2
+  count: 10418
+  date: "2026-12-10"
+  source: Google 地圖
+operator:
+  name: 高雄市政府水利局
+  url: https://wrb.kcg.gov.tw/ActivitiesDetailC001100.aspx?Cond=556fb1f7-05b2-4381-b801-e7c825ef220b
 lastChecked: 2026-07-24
 sources:
   - name: 高雄旅遊網

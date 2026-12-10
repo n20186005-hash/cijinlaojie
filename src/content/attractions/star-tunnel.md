@@ -19,6 +19,9 @@ bestTime: 白天皆可，夏季午後可避暑
 strollerFriendly: true
 nearby: 旗津海水浴場、旗后砲台、海岸公園
 order: 4
+operator:
+  name: "高雄市政府觀光局"
+  url: "https://khh.travel/zh-tw/attractions/detail/117/"
 lastChecked: 2026-07-24
 sources:
   - name: 高雄旅遊網

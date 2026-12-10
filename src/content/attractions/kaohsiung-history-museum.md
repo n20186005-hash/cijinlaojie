@@ -1,0 +1,44 @@
+---
+image: /images/kaohsiung-history-museum.webp
+imageAlt: "高雄市立歷史博物館實景"
+name: "高雄市立歷史博物館"
+summary: "從舊市政府建築進入高雄近代史。先看對稱外觀，再進館理解建築與二二八事件及市政演變的關係。"
+area: "harbor"
+address: "高雄市鹽埕區中正四路272號"
+walkTime: "從捷運鹽埕埔站沿中正四路向愛河走。"
+suggestedDuration: "45–90 分鐘"
+openingHours: "週二至週日 09:00–17:00，連假依公告"
+lastChecked: "2026-12-10"
+order: 29
+operator:
+  name: "高雄市立歷史博物館"
+  url: "https://khh.travel/zh-tw/attractions/detail/216/"
+sources:
+  - name: "高雄市立歷史博物館｜參觀資訊"
+    url: "https://khh.travel/zh-tw/attractions/detail/216/"
+faq:
+  - q: "從哪裡進入？"
+    a: "從捷運鹽埕埔站沿中正四路向愛河走。"
+  - q: "建議停留多久？"
+    a: "可先留 45–90 分鐘。"
+  - q: "什麼時候可以到訪？"
+    a: "週二至週日 09:00–17:00，連假依公告"
+  - q: "現場參觀要留意什麼？"
+    a: "館內有時換展；看特定主題前先查常設展與特展資訊。"
+  - q: "看完可以去哪裡？"
+    a: "可續往高雄市立電影館，兩站之間可依各頁交通資訊安排。"
+---
+
+## 到訪建議
+
+館內有時換展；看特定主題前先查常設展與特展資訊。
+
+## 拍照與觀察
+
+在館前廣場取正面，讓中央塔與兩側塔樓入鏡。
+
+## 行程安排
+
+1. 從捷運鹽埕埔站沿中正四路向愛河走。
+2. 在高雄市立歷史博物館預留 45–90 分鐘，依照當日開放範圍遊覽。
+3. 可續往[高雄市立電影館](/attractions/kaohsiung-film-archive/)，兩站之間可依各頁交通資訊安排。

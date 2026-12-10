@@ -17,16 +17,17 @@ const { src, alt, class: cls = '', sizes = '(max-width: 768px) 100vw, 768px', ea
 
 const slug = src.replace(/^.*\/images\//, '').replace(/\.[a-z]+$/i, '');
 const info = (meta as Record<string, { w: number; h: number }>)[slug];
-const jpg = `/images/${slug}.jpg`;
+const singleWebp = src.endsWith('.webp');
+const fallback = singleWebp ? src : `/images/${slug}.jpg`;
 const has1600 = info && info.w >= 1600;
 const srcset = has1600
   ? `/images/${slug}-800.webp 800w, /images/${slug}-1600.webp 1600w`
-  : `/images/${slug}-800.webp 800w`;
+  : `/images/${slug}-800.webp ${Math.min(info?.w ?? 800, 800)}w`;
 ---
 <picture>
-  <source type="image/webp" srcset={srcset} sizes={sizes} />
+  {!singleWebp && <source type="image/webp" srcset={srcset} sizes={sizes} />}
   <img
-    src={jpg}
+    src={fallback}
     alt={alt}
     width={info?.w}
     height={info?.h}

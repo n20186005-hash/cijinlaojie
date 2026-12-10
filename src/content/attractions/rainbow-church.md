@@ -19,6 +19,9 @@ bestTime: 傍晚，逆光與倒影效果佳
 strollerFriendly: true
 nearby: 旗津海岸公園、旗津海水浴場、貝殼館
 order: 6
+operator:
+  name: "高雄市政府觀光局旗津風景區管理站"
+  url: "https://admin.khh.travel/zh-tw/industryapply/newsdetail/51"
 lastChecked: 2026-07-24
 sources:
   - name: 高雄旅遊網

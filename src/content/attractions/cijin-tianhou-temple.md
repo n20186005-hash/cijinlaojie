@@ -19,6 +19,9 @@ bestTime: 全天皆可，傍晚較涼爽
 strollerFriendly: true
 nearby: 旗津老街、旗后觀光市場
 order: 1
+operator:
+  name: "天后宮管理委員會"
+  url: "https://tcmb.culture.tw/zh-tw/detail?id=19851127000079&indexCode=BOCH_CountryCulture_11"
 lastChecked: 2026-07-24
 sources:
   - name: 高雄旅遊網

@@ -132,5 +132,208 @@
     "title": "海鮮料理（AI 生成示意圖）",
     "licence": "網站自有素材",
     "author": "OpenAI 圖像生成（由本站製作）"
+  },
+  "cijin-shell-gallery": {
+    "file": "/images/cijin-shell-gallery.webp",
+    "title": "File:Cijin Shell Museum.JPG",
+    "licence": "CC BY-SA 3.0",
+    "author": "SSR2000",
+    "source": "https://commons.wikimedia.org/wiki/File:Cijin_Shell_Museum.JPG"
+  },
+  "cijin-fishing-harbor": {
+    "file": "/images/cijin-fishing-harbor.webp",
+    "title": "File:Cijin Fishing Port in Kaohsiung, Taiwan.JPG",
+    "licence": "CC BY-SA 3.0",
+    "author": "SSR2000",
+    "source": "https://commons.wikimedia.org/wiki/File:Cijin_Fishing_Port_in_Kaohsiung,_Taiwan.JPG"
+  },
+  "zhongzhou-ferry-terminal": {
+    "file": "/images/zhongzhou-ferry-terminal.webp",
+    "title": "File:2025-02-18 Kaohsiung City Ship Company's Jiankang and Pingan ships at Zhongzhou Ferry Terminal 02.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "鐵路Railway",
+    "source": "https://commons.wikimedia.org/wiki/File:2025-02-18_Kaohsiung_City_Ship_Company%27s_Jiankang_and_Pingan_ships_at_Zhongzhou_Ferry_Terminal_02.jpg"
+  },
+  "shaochuantou-park": {
+    "file": "/images/shaochuantou-park.webp",
+    "title": "File:Shaochuantou Park.JPG",
+    "licence": "CC BY-SA 3.0",
+    "author": "SSR2000",
+    "source": "https://commons.wikimedia.org/wiki/File:Shaochuantou_Park.JPG"
+  },
+  "hamasen-railway-park": {
+    "file": "/images/hamasen-railway-park.webp",
+    "title": "File:Sky Balcony east view Hamasen Railway Cultural Park Kaohsiung 2026 03 30.jpg",
+    "licence": "CC0",
+    "author": "The Nature Box",
+    "source": "https://commons.wikimedia.org/wiki/File:Sky_Balcony_east_view_Hamasen_Railway_Cultural_Park_Kaohsiung_2026_03_30.jpg"
+  },
+  "hamasen-daitian-temple": {
+    "file": "/images/hamasen-daitian-temple.webp",
+    "title": "File:Statue of Wei Tuo at Daitian Temple, Kaohsiung.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "Tiouraren (Y.-C. Tsai)",
+    "source": "https://commons.wikimedia.org/wiki/File:Statue_of_Wei_Tuo_at_Daitian_Temple,_Kaohsiung.jpg"
+  },
+  "takao-british-consulate": {
+    "file": "/images/takao-british-consulate.webp",
+    "title": "File:Former British Consulate at Takao.jpg",
+    "licence": "CC BY 2.0",
+    "author": "clsung (@flickr)",
+    "source": "https://commons.wikimedia.org/wiki/File:Former_British_Consulate_at_Takao.jpg"
+  },
+  "kaohsiung-budokan": {
+    "file": "/images/kaohsiung-budokan.webp",
+    "title": "File:Kaohsiung Wude Hall on a sunny afternoon in February.jpg",
+    "licence": "CC BY-SA 2.0",
+    "author": "Bevis Chen",
+    "source": "https://commons.wikimedia.org/wiki/File:Kaohsiung_Wude_Hall_on_a_sunny_afternoon_in_February.jpg"
+  },
+  "sizihwan": {
+    "file": "/images/sizihwan.webp",
+    "title": "File:Sizihwan Scenic Area-2025.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "Allervous",
+    "source": "https://commons.wikimedia.org/wiki/File:Sizihwan_Scenic_Area-2025.jpg"
+  },
+  "shoushan-zoo": {
+    "file": "/images/shoushan-zoo.webp",
+    "title": "File:Shoushan Zoo Entrance 2023.jpg",
+    "licence": "Attribution",
+    "author": "壽山動物園",
+    "source": "https://commons.wikimedia.org/wiki/File:Shoushan_Zoo_Entrance_2023.jpg"
+  },
+  "pier-2-art-center": {
+    "file": "/images/pier-2-art-center.webp",
+    "title": "File:Pier-2 Art Center.jpg",
+    "licence": "CC BY 2.0",
+    "author": "Anav Rin from Gushan, Kaohsiung, Taipei",
+    "source": "https://commons.wikimedia.org/wiki/File:Pier-2_Art_Center.jpg"
+  },
+  "kw2": {
+    "file": "/images/kw2.webp",
+    "title": "File:高雄歷史新基地 棧貳庫 KW2.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "HSIAO, WEN-CHIEN",
+    "source": "https://commons.wikimedia.org/wiki/File:%E9%AB%98%E9%9B%84%E6%AD%B7%E5%8F%B2%E6%96%B0%E5%9F%BA%E5%9C%B0_%E6%A3%A7%E8%B2%B3%E5%BA%AB_KW2.jpg"
+  },
+  "dagang-bridge": {
+    "file": "/images/dagang-bridge.webp",
+    "title": "File:Dagang Bridge.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "Matt8830",
+    "source": "https://commons.wikimedia.org/wiki/File:Dagang_Bridge.jpg"
+  },
+  "kaohsiung-film-archive": {
+    "file": "/images/kaohsiung-film-archive.webp",
+    "title": "File:Kaohsiung Film Archive 2015.JPG",
+    "licence": "CC BY-SA 4.0",
+    "author": "Wpcpey",
+    "source": "https://commons.wikimedia.org/wiki/File:Kaohsiung_Film_Archive_2015.JPG"
+  },
+  "kaohsiung-port-cruise-terminal": {
+    "file": "/images/kaohsiung-port-cruise-terminal.webp",
+    "title": "File:Kaohsiung Port Cruise Terminal 20230210.jpg",
+    "licence": "Attribution",
+    "author": "高雄市政府海洋局",
+    "source": "https://commons.wikimedia.org/wiki/File:Kaohsiung_Port_Cruise_Terminal_20230210.jpg"
+  },
+  "love-pier": {
+    "file": "/images/love-pier.webp",
+    "title": "File:Dock of Love Pier in Kaohsiung, Taiwan.JPG",
+    "licence": "CC BY-SA 3.0",
+    "author": "SSR2000",
+    "source": "https://commons.wikimedia.org/wiki/File:Dock_of_Love_Pier_in_Kaohsiung,_Taiwan.JPG"
+  },
+  "shoushan-martyrs-shrine": {
+    "file": "/images/shoushan-martyrs-shrine.webp",
+    "title": "File:Martyrs' Shrine, Kaohsiung.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "Legolas1024",
+    "source": "https://commons.wikimedia.org/wiki/File:Martyrs%27_Shrine,_Kaohsiung.jpg"
+  },
+  "syongjhen-north-gate": {
+    "file": "/images/syongjhen-north-gate.webp",
+    "title": "File:Syongjhen North Gate on a cloudy morning in February.jpg",
+    "licence": "CC BY-SA 2.0",
+    "author": "Bevis Chen",
+    "source": "https://commons.wikimedia.org/wiki/File:Syongjhen_North_Gate_on_a_cloudy_morning_in_February.jpg"
+  },
+  "hamasen-trade-building": {
+    "file": "/images/hamasen-trade-building.webp",
+    "title": "File:鼓山區貿易商大樓20200604.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "地下高雄",
+    "source": "https://commons.wikimedia.org/wiki/File:%E9%BC%93%E5%B1%B1%E5%8D%80%E8%B2%BF%E6%98%93%E5%95%86%E5%A4%A7%E6%A8%9320200604.jpg"
+  },
+  "kaohsiung-music-center": {
+    "file": "/images/kaohsiung-music-center.webp",
+    "title": "File:Kaohsiung Music Center 20240919-2.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "Suicasmo",
+    "source": "https://commons.wikimedia.org/wiki/File:Kaohsiung_Music_Center_20240919-2.jpg"
+  },
+  "kaohsiung-history-museum": {
+    "file": "/images/kaohsiung-history-museum.webp",
+    "title": "File:Kaohsiung Museum of History 20130908.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "Suicasmo",
+    "source": "https://commons.wikimedia.org/wiki/File:Kaohsiung_Museum_of_History_20130908.jpg"
+  },
+  "yancheng-first-market": {
+    "file": "/images/yancheng-first-market.webp",
+    "title": "File:2023.07.08 高雄市鹽埕第一公有零售市場.jpg",
+    "licence": "CC BY 2.0",
+    "author": "中華民國總統府",
+    "source": "https://commons.wikimedia.org/wiki/File:2023.07.08_%E9%AB%98%E9%9B%84%E5%B8%82%E9%B9%BD%E5%9F%95%E7%AC%AC%E4%B8%80%E5%85%AC%E6%9C%89%E9%9B%B6%E5%94%AE%E5%B8%82%E5%A0%B4.jpg"
+  },
+  "glory-pier": {
+    "file": "/images/glory-pier.webp",
+    "title": "File:Glory Pier, Kaohsiung, Taiwan 20131017.jpg",
+    "licence": "CC BY 2.0",
+    "author": "MiNe",
+    "source": "https://commons.wikimedia.org/wiki/File:Glory_Pier,_Kaohsiung,_Taiwan_20131017.jpg"
+  },
+  "starlight-waterfront-park": {
+    "file": "/images/starlight-waterfront-park.webp",
+    "title": "File:Singuang Riverside Park 51584-Kaohshiung (48702920212).jpg",
+    "licence": "CC BY 2.0",
+    "author": "xiquinhosilva",
+    "source": "https://commons.wikimedia.org/wiki/File:Singuang_Riverside_Park_51584-Kaohshiung_(48702920212).jpg"
+  },
+  "kaohsiung-exhibition-center": {
+    "file": "/images/kaohsiung-exhibition-center.webp",
+    "title": "File:Kaohsiung Taiwan Kaohsiung-Exhibition-Center-02.jpg",
+    "licence": "CC BY-SA 3.0",
+    "author": "CEphoto, Uwe Aranas",
+    "source": "https://commons.wikimedia.org/wiki/File:Kaohsiung_Taiwan_Kaohsiung-Exhibition-Center-02.jpg"
+  },
+  "hongmaogang-cultural-park": {
+    "file": "/images/hongmaogang-cultural-park.webp",
+    "title": "File:Hongmaogang Cultural Park (Taiwan).jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "Mk2010",
+    "source": "https://commons.wikimedia.org/wiki/File:Hongmaogang_Cultural_Park_(Taiwan).jpg"
+  },
+  "kaohsiung-main-library": {
+    "file": "/images/kaohsiung-main-library.webp",
+    "title": "File:Kaohsiung Main Library 201507.jpg",
+    "licence": "CC BY 4.0",
+    "author": "Wpcpey",
+    "source": "https://commons.wikimedia.org/wiki/File:Kaohsiung_Main_Library_201507.jpg"
+  },
+  "zhongdu-wetlands": {
+    "file": "/images/zhongdu-wetlands.webp",
+    "title": "File:三民區中都濕地公園內的吊橋.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "雅婕",
+    "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%89%E6%B0%91%E5%8D%80%E4%B8%AD%E9%83%BD%E6%BF%95%E5%9C%B0%E5%85%AC%E5%9C%92%E5%85%A7%E7%9A%84%E5%90%8A%E6%A9%8B.jpg"
+  },
+  "cijin-guangji-temple": {
+    "file": "/images/cijin-guangji-temple.webp",
+    "title": "中洲廣濟宮正面",
+    "licence": "",
+    "author": "拜好廟求好運",
+    "source": "https://www.17baibai.com.tw/temple/index/1368"
   }
 }

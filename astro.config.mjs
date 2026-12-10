@@ -13,7 +13,6 @@ export default defineConfig({
     sitemap({
       i18n: undefined,
       changefreq: 'weekly',
-      lastmod: new Date(),
     }),
   ],
   vite: {

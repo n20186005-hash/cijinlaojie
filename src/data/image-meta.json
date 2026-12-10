@@ -98,5 +98,121 @@
     "w": 1600,
     "h": 1200,
     "ratio": 1.3333
+  },
+  "cijin-shell-gallery": {
+    "w": 800,
+    "h": 600
+  },
+  "cijin-fishing-harbor": {
+    "w": 800,
+    "h": 600
+  },
+  "zhongzhou-ferry-terminal": {
+    "w": 800,
+    "h": 534
+  },
+  "shaochuantou-park": {
+    "w": 800,
+    "h": 600
+  },
+  "hamasen-railway-park": {
+    "w": 800,
+    "h": 600
+  },
+  "hamasen-daitian-temple": {
+    "w": 369,
+    "h": 800
+  },
+  "takao-british-consulate": {
+    "w": 800,
+    "h": 534
+  },
+  "kaohsiung-budokan": {
+    "w": 800,
+    "h": 600
+  },
+  "sizihwan": {
+    "w": 800,
+    "h": 603
+  },
+  "shoushan-zoo": {
+    "w": 800,
+    "h": 602
+  },
+  "pier-2-art-center": {
+    "w": 800,
+    "h": 600
+  },
+  "kw2": {
+    "w": 800,
+    "h": 534
+  },
+  "dagang-bridge": {
+    "w": 800,
+    "h": 600
+  },
+  "kaohsiung-film-archive": {
+    "w": 800,
+    "h": 534
+  },
+  "kaohsiung-port-cruise-terminal": {
+    "w": 800,
+    "h": 566
+  },
+  "love-pier": {
+    "w": 800,
+    "h": 600
+  },
+  "shoushan-martyrs-shrine": {
+    "w": 800,
+    "h": 534
+  },
+  "syongjhen-north-gate": {
+    "w": 800,
+    "h": 600
+  },
+  "hamasen-trade-building": {
+    "w": 800,
+    "h": 534
+  },
+  "kaohsiung-music-center": {
+    "w": 800,
+    "h": 534
+  },
+  "kaohsiung-history-museum": {
+    "w": 800,
+    "h": 536
+  },
+  "yancheng-first-market": {
+    "w": 800,
+    "h": 420
+  },
+  "glory-pier": {
+    "w": 800,
+    "h": 534
+  },
+  "starlight-waterfront-park": {
+    "w": 800,
+    "h": 442
+  },
+  "kaohsiung-exhibition-center": {
+    "w": 800,
+    "h": 534
+  },
+  "hongmaogang-cultural-park": {
+    "w": 800,
+    "h": 450
+  },
+  "kaohsiung-main-library": {
+    "w": 800,
+    "h": 534
+  },
+  "zhongdu-wetlands": {
+    "w": 800,
+    "h": 450
+  },
+  "cijin-guangji-temple": {
+    "w": 480,
+    "h": 480
   }
 }

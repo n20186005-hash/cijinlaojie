@@ -18,6 +18,9 @@ accessibility: 山上古蹟有坡度與階梯，不適合嬰兒車與輪椅
 bestTime: 上午或傍晚，避開正午曝曬
 nearby: 旗后燈塔、星空隧道
 order: 3
+operator:
+  name: "高雄市政府文化局"
+  url: "https://art-garden.khcc.gov.tw/files/original/news_attachment/2360990538688c5df6227e4.pdf#page=3"
 lastChecked: 2026-07-24
 sources:
   - name: 高雄旅遊網
