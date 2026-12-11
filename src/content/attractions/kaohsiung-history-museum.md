@@ -8,6 +8,12 @@ address: "高雄市鹽埕區中正四路272號"
 walkTime: "從捷運鹽埕埔站沿中正四路向愛河走。"
 suggestedDuration: "45–90 分鐘"
 openingHours: "週二至週日 09:00–17:00，連假依公告"
+rating:
+  value: 3.9
+  count: 138
+  date: "2026-12-11"
+  source: Tripadvisor
+  url: "https://www.tripadvisor.com/Attraction_Review-g13808557-d2075283-Reviews-Kaohsiung_Museums_of_History-Yancheng_Kaohsiung.html"
 lastChecked: "2026-12-10"
 order: 29
 operator:

@@ -9,6 +9,12 @@ walkTime: "搭輕軌至高雄展覽館站；搭紅線可從三多商圈站向港
 suggestedDuration: "25–45 分鐘，不含展會"
 openingHours: "中央大街 09:00–18:00，展會另訂"
 admission: "展會依活動票價"
+rating:
+  value: 3.9
+  count: 29
+  date: "2026-12-11"
+  source: Tripadvisor
+  url: "https://www.tripadvisor.com/Attraction_Review-g13806806-d10391446-Reviews-Kaohsiung_Exhibition_Center-Qianzhen_Kaohsiung.html"
 lastChecked: "2026-12-10"
 order: 36
 operator:

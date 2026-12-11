@@ -9,6 +9,15 @@ walkTime: "搭輕軌至真愛碼頭站，沿水岸到原高雄港12號碼頭。"
 suggestedDuration: "15–30 分鐘"
 openingHours: "依岸線通行公告"
 admission: "免費"
+operator:
+  name: "高雄流行音樂中心（真愛碼頭側展演園區）"
+  url: "https://urban-web.kcg.gov.tw/KDA/web_upload/KDA05/KDA0503/20230413140752-7.pdf#page=27"
+mapPlaceId: ChIJJ3zLj3gEbjQRjBxVV5pUqzs
+rating:
+  value: 4.4
+  count: 513
+  date: "2026-12-11"
+  source: Google 地圖
 lastChecked: "2026-12-10"
 order: 33
 sources:

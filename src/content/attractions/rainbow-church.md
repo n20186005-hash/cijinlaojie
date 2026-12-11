@@ -22,6 +22,12 @@ order: 6
 operator:
   name: "高雄市政府觀光局旗津風景區管理站"
   url: "https://admin.khh.travel/zh-tw/industryapply/newsdetail/51"
+rating:
+  value: 4.3
+  count: 89
+  date: "2026-12-11"
+  source: Trip.com
+  url: "https://tw.trip.com/moments/theme/poi-rainbow-church-23949113-guides-993135/"
 lastChecked: 2026-07-24
 sources:
   - name: 高雄旅遊網

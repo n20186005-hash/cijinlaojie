@@ -9,6 +9,12 @@ walkTime: "從捷運鹽埕埔站走向愛河西岸，沿河西路往南。"
 suggestedDuration: "20–40 分鐘，不含電影"
 openingHours: "13:30–21:30，週一休館，依館方公告"
 admission: "放映依票價"
+mapPlaceId: ChIJqbSBdHkEbjQRZZy3GpZdl-o
+rating:
+  value: 4.4
+  count: 1889
+  date: "2026-12-11"
+  source: Google 地圖
 lastChecked: "2026-12-10"
 order: 30
 operator:

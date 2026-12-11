@@ -12,6 +12,12 @@ admission: "免費入館，餐飲另計"
 operator:
   name: "高雄港區土地開發股份有限公司"
   url: "https://www.kpld.com.tw/"
+mapPlaceId: ChIJh6Ul5YoDbjQRptEmlTLmzrM
+rating:
+  value: 4.4
+  count: 330
+  date: "2026-12-11"
+  source: Google 地圖
 lastChecked: "2026-12-10"
 order: 26
 sources:

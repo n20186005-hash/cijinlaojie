@@ -29,6 +29,7 @@ const attractions = defineCollection({
       count: z.number().int().positive(),
       date: dateString,
       source: z.string(),
+      url: z.string().url().optional(),
     }).optional(),
     faq: z.array(z.object({ q: z.string(), a: z.string() })).optional(),
     address: z.string().optional(),

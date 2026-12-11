@@ -21,6 +21,12 @@ order: 3
 operator:
   name: "高雄市政府文化局"
   url: "https://art-garden.khcc.gov.tw/files/original/news_attachment/2360990538688c5df6227e4.pdf#page=3"
+rating:
+  value: 4.0
+  count: 107
+  date: "2026-12-11"
+  source: Tripadvisor
+  url: "https://www.tripadvisor.com.tw/Attraction_Review-g13806813-d2051606-Reviews-Cihou_Fort-Qijin_Kaohsiung.html"
 lastChecked: 2026-07-24
 sources:
   - name: 高雄旅遊網

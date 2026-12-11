@@ -8,6 +8,12 @@ address: "高雄市苓雅區海邊路5號"
 walkTime: "搭輕軌到旅運中心站，循車站出入口走到旅運中心。"
 suggestedDuration: "25–45 分鐘"
 openingHours: "依港務公司與郵輪作業公告"
+mapPlaceId: ChIJd5E4x4MDbjQR_BjwnYFsrnk
+rating:
+  value: 4.3
+  count: 1293
+  date: "2026-12-11"
+  source: Google 地圖
 lastChecked: "2026-12-10"
 order: 32
 operator:

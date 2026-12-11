@@ -118,7 +118,12 @@ const jsonLd = [
 
     <section class="prose-cijin mt-8">
       <h2>遊客評價</h2>
-      {d.rating && <p>{d.rating.value.toFixed(1)} / 5（{d.rating.count.toLocaleString('zh-TW')} 則評價），來源為{d.rating.source}，資料日期 {d.rating.date}。</p>}
+      {d.rating && (
+        <p>
+          {d.rating.value.toFixed(1)} / 5（{d.rating.count.toLocaleString('zh-TW')} 則評價），
+          來源：<a href={d.rating.url ?? mapUrl}>{d.rating.source}</a>，查詢日期 {d.rating.date}。
+        </p>
+      )}
       <a href={mapUrl}>前往 Google 地圖查看{d.name}的評價</a>
     </section>
     <SourceList sources={d.sources} lastChecked={d.lastChecked} />

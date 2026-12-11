@@ -11,6 +11,12 @@ openingHours: "海岸公共區域依通行公告"
 operator:
   name: "高雄市政府觀光局（西子灣觀景平台）"
   url: "https://admin.khh.travel/zh-tw/statics/duty"
+rating:
+  value: 4.8
+  count: 805
+  date: "2026-12-11"
+  source: Trip.com
+  url: "https://hk.trip.com/moments/poi-sizihwan-scenic-area-81251/"
 lastChecked: "2026-12-10"
 order: 20
 sources:

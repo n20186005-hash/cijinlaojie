@@ -9,6 +9,12 @@ walkTime: "從捷運鹽埕埔站步行，轉瀨南街找公有市場入口。"
 suggestedDuration: "25–45 分鐘"
 openingHours: "各攤依營業公告"
 admission: "免費入場"
+mapPlaceId: ChIJS6GV03YEbjQRW_5LzzwRe4Y
+rating:
+  value: 4.4
+  count: 677
+  date: "2026-12-11"
+  source: Google 地圖
 lastChecked: "2026-12-10"
 order: 31
 operator:

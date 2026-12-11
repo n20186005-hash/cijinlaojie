@@ -22,6 +22,12 @@ order: 1
 operator:
   name: "天后宮管理委員會"
   url: "https://tcmb.culture.tw/zh-tw/detail?id=19851127000079&indexCode=BOCH_CountryCulture_11"
+rating:
+  value: 3.6
+  count: 91
+  date: "2026-12-11"
+  source: Tripadvisor
+  url: "https://www.tripadvisor.com/Attraction_Review-g13806813-d1815195-Reviews-Chijin_Tianhou_Temple-Qijin_Kaohsiung.html"
 lastChecked: 2026-07-24
 sources:
   - name: 高雄旅遊網

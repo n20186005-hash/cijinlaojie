@@ -12,6 +12,12 @@ admission: "免費"
 operator:
   name: "臺灣港務股份有限公司高雄港務分公司"
   url: "https://kh.twport.com.tw/news/News?a=248&id=10928"
+rating:
+  value: 4.5
+  count: 11
+  date: "2026-12-11"
+  source: Tripadvisor
+  url: "https://www.tripadvisor.com/Attraction_Review-g13808557-d25399342-Reviews-Great_Harbor_Bridge-Yancheng_Kaohsiung.html"
 lastChecked: "2026-12-10"
 order: 27
 sources:

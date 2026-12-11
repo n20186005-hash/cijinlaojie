@@ -22,6 +22,12 @@ order: 4
 operator:
   name: "高雄市政府觀光局"
   url: "https://khh.travel/zh-tw/attractions/detail/117/"
+rating:
+  value: 3.6
+  count: 93
+  date: "2026-12-11"
+  source: Tripadvisor
+  url: "https://www.tripadvisor.com/Attraction_Review-g13806813-d8615304-Reviews-Qijin_Xingkong_Tunnel-Qijin_Kaohsiung.html"
 lastChecked: 2026-07-24
 sources:
   - name: 高雄旅遊網

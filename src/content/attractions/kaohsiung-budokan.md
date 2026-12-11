@@ -8,6 +8,12 @@ address: "高雄市鼓山區登山街36號"
 walkTime: "出捷運哈瑪星站後轉登山街，沿街走到武德殿入口。"
 suggestedDuration: "20–35 分鐘"
 openingHours: "週二至週日 10:00–18:00，連假依公告"
+rating:
+  value: 4.7
+  count: 3
+  date: "2026-12-11"
+  source: Trip.com
+  url: "https://tw.trip.com/moments/poi-wude-martial-arts-center-39037170/"
 lastChecked: "2026-12-10"
 order: 19
 operator:

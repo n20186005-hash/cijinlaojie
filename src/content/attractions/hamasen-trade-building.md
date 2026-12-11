@@ -8,6 +8,15 @@ address: "高雄市鼓山區臨海三路與捷興二街口一帶"
 walkTime: "從捷運哈瑪星站往舊打狗驛附近步行，沿臨海三路找轉角街屋。"
 suggestedDuration: "15–25 分鐘"
 openingHours: "室內依營運公告"
+operator:
+  name: "高雄市進出口商業同業公會（建物產權）"
+  url: "https://cissearch.kcc.gov.tw/System/Proposal/Detail.aspx?ct=0A42381EC11CB8EE&s=1440F340CC89AEE1"
+mapPlaceId: ChIJCaXYUXUEbjQRhkKssbtiiww
+rating:
+  value: 4.6
+  count: 264
+  date: "2026-12-11"
+  source: Google 地圖
 lastChecked: "2026-12-10"
 order: 24
 sources:

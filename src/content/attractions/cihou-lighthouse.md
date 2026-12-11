@@ -21,6 +21,12 @@ order: 2
 operator:
   name: "交通部航港局"
   url: "https://tcmb.culture.tw/zh-tw/detail?id=19851127000080&indexCode=BOCH_CountryCulture_11"
+rating:
+  value: 4.0
+  count: 211
+  date: "2026-12-11"
+  source: Tripadvisor
+  url: "https://www.tripadvisor.com/Attraction_Review-g13806813-d2051613-Reviews-Kaohsiung_Cihou_Lighthouse-Qijin_Kaohsiung.html"
 lastChecked: 2026-07-24
 sources:
   - name: 高雄旅遊網

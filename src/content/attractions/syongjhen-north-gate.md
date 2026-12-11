@@ -12,6 +12,12 @@ admission: "免費"
 operator:
   name: "高雄市政府文化局"
   url: "https://art-garden.khcc.gov.tw/files/original/news_attachment/2360990538688c5df6227e4.pdf#page=3"
+mapPlaceId: ChIJPZ8SS_EDbjQRX77UwVXRPTg
+rating:
+  value: 4.3
+  count: 7
+  date: "2026-12-11"
+  source: Google 地圖
 lastChecked: "2026-12-10"
 order: 23
 sources:

@@ -12,6 +12,12 @@ admission: "免費"
 operator:
   name: "高雄市政府觀光局"
   url: "https://admin.khh.travel/zh-tw/statics/duty"
+mapPlaceId: ChIJQVlDhvYDbjQRWV8ofk0Xj5E
+rating:
+  value: 4.4
+  count: 129
+  date: "2026-12-11"
+  source: Google 地圖
 lastChecked: "2026-12-10"
 order: 15
 sources:

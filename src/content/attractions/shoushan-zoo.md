@@ -9,6 +9,12 @@ walkTime: "從鹽埕埔站附近按園方指引轉乘56路，搭至動物園入�
 suggestedDuration: "2–3 小時"
 openingHours: "週二至週日 09:00–17:00，16:30停止入園；假日依園方公告"
 admission: "售票入園"
+rating:
+  value: 3.8
+  count: 102
+  date: "2026-12-11"
+  source: Tripadvisor
+  url: "https://www.tripadvisor.com/Attraction_Review-g13806615-d6602164-Reviews-Shoushan_Zoo-Gushan_Kaohsiung.html"
 lastChecked: "2026-12-10"
 order: 21
 operator:

@@ -9,6 +9,12 @@ walkTime: "搭輕軌到駁二蓬萊或駁二大義，想從大勇倉庫群開始
 suggestedDuration: "60–120 分鐘"
 openingHours: "展館週一至週四 10:00–17:30，週五至週日及國定假日 10:00–19:30"
 admission: "戶外免費，部分展覽售票"
+rating:
+  value: 4.3
+  count: 1871
+  date: "2026-12-11"
+  source: Tripadvisor
+  url: "https://www.tripadvisor.com.my/Attraction_Review-g13808557-d2526629-Reviews-The_Pier_2_Art_Centre-Yancheng_Kaohsiung.html"
 lastChecked: "2026-12-10"
 order: 25
 operator:

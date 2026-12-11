@@ -8,6 +8,12 @@ address: "高雄市鼓山區忠義路32號"
 walkTime: "搭56路公車至情人觀景台站，沿忠義路步行至忠烈祠。"
 suggestedDuration: "20–35 分鐘"
 openingHours: "08:00–17:00"
+rating:
+  value: 4.7
+  count: 40
+  date: "2026-12-11"
+  source: Trip.com
+  url: "https://tw.trip.com/travel-guide/attraction/kaohsiung/kaohsiung-martyrs-shrine-13455935?poiType=3"
 lastChecked: "2026-12-10"
 order: 22
 operator:

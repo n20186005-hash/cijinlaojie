@@ -8,6 +8,12 @@ address: "高雄市旗津區北汕巷50至60號"
 walkTime: "由風車公園一帶往島的港側走，導航設定北汕巷的漁港入口。"
 suggestedDuration: "25–40 分鐘"
 openingHours: "高雄旅遊網列 09:00–17:00、週末公休；各區依現場公告"
+mapPlaceId: ChIJA4vnCwADbjQRbQKABaD3vpw
+rating:
+  value: 4.1
+  count: 54
+  date: "2026-12-11"
+  source: Google 地圖
 lastChecked: "2026-12-10"
 order: 12
 operator:

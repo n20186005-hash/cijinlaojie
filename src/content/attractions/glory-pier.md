@@ -9,6 +9,9 @@ walkTime: "從輕軌光榮碼頭站出站，沿海邊路走向水岸。"
 suggestedDuration: "20–35 分鐘"
 openingHours: "依岸線通行公告"
 admission: "免費"
+operator:
+  name: "高雄流行音樂中心（光榮碼頭側展演園區）"
+  url: "https://urban-web.kcg.gov.tw/KDA/web_upload/KDA05/KDA0503/20230413140752-7.pdf#page=27"
 lastChecked: "2026-12-10"
 order: 34
 mapPlaceId: ChIJb7thMX8EbjQRE9FsiIZH9vE

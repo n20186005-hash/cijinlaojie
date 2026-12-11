@@ -11,6 +11,12 @@ openingHours: "依廟方公告"
 operator:
   name: "廣濟宮管理委員會"
   url: "https://www.ntl.edu.tw/public/ntl/4216/%E8%8E%8A%E4%BB%81%E8%AA%A0%E5%85%A8%E6%96%87.pdf#page=72"
+mapPlaceId: ChIJ9Wd196oDbjQRn-ILVQQbFBo
+rating:
+  value: 4.4
+  count: 218
+  date: "2026-12-11"
+  source: Google 地圖
 lastChecked: "2026-12-10"
 order: 13
 sources:

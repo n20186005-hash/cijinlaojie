@@ -9,6 +9,15 @@ walkTime: "從鼓山輪渡站走濱海一路，轉鼓波街往廟埕。"
 suggestedDuration: "15–25 分鐘"
 openingHours: "05:00–22:00"
 admission: "免費"
+operator:
+  name: "高雄哈瑪星代天宮董事會"
+  url: "https://www.daitienkung.org.tw/list.asp"
+rating:
+  value: 3.7
+  count: 27
+  date: "2026-12-11"
+  source: Tripadvisor
+  url: "https://cn.tripadvisor.com/Attraction_Review-g13806615-d2015072-Reviews-Daitiangong-Gushan_Kaohsiung.html"
 lastChecked: "2026-12-10"
 order: 17
 sources:

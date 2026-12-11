@@ -9,6 +9,12 @@ walkTime: "從捷運三多商圈站沿新光路向港口步行，或從輕軌高
 suggestedDuration: "30–60 分鐘"
 openingHours: "週二至週日 10:00–22:00，各樓層依館方公告"
 admission: "免費"
+rating:
+  value: 4.5
+  count: 439
+  date: "2026-12-11"
+  source: Tripadvisor
+  url: "https://www.tripadvisor.com/Attraction_Review-g13806806-d7645003-Reviews-Kaohsiung_Main_Public_Library-Qianzhen_Kaohsiung.html"
 lastChecked: "2026-12-10"
 order: 38
 operator:

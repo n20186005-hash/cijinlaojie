@@ -12,6 +12,12 @@ admission: "免費"
 operator:
   name: "高雄市政府工務局公園處"
   url: "https://pwbpo.kcg.gov.tw/News_Content.aspx?n=DFD021AC89683025&s=63072FCDFC75198C&sms=AF7B9DF2BAAF20F2"
+mapPlaceId: ChIJcX8Pg0QEbjQRGOa4kuTOeWU
+rating:
+  value: 4.2
+  count: 2719
+  date: "2026-12-11"
+  source: Google 地圖
 lastChecked: "2026-12-10"
 order: 39
 sources:
