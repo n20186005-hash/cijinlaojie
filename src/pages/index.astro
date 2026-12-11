@@ -7,7 +7,7 @@ import Card from '../components/Card.astro';
 import { FERRY } from '../data/ferry';
 import { UPDATES } from '../data/updates';
 import { WALK_LEGS } from '../data/places';
-import { abs, touristAttractionJsonLd, faqPageJsonLd } from '../lib/seo';
+import { touristAttractionJsonLd, faqPageJsonLd } from '../lib/seo';
 import { ATTRACTION } from '../config';
 import { FAQ } from '../data/faq';
 
@@ -166,6 +166,23 @@ const jsonLd = [
         </div>
       ))}
     </div>
+  </Section>
+
+  <Section title="周邊遊覽" href="/attractions/" class="mt-14">
+    <ul class="grid gap-3 sm:grid-cols-3">
+      {[
+        { id: 'cijin', title: '旗津島內', example: '海岸公園、貝殼館與觀光漁港' },
+        { id: 'gushan', title: '哈瑪星與鼓山', example: '鐵道園區、貿易商大樓與西子灣' },
+        { id: 'harbor', title: '高雄港沿線', example: '駁二、大港橋與亞洲新灣區' },
+      ].map(({ id, title, example }) => (
+        <li>
+          <a href={`/attractions/#${id}`} class="block rounded-lg border border-sand-200 bg-white px-3 py-2 hover:border-sea-400 hover:shadow-sm transition">
+            <span class="text-sm font-semibold text-harbor-900">{title}</span>
+            <span class="mt-0.5 block text-xs text-ink-700">{example}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
   </Section>
 
   <!-- 渡輪交通 -->

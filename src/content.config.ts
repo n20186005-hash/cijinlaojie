@@ -23,6 +23,7 @@ const attractions = defineCollection({
     imageAlt: z.string().optional(),
     mapPlaceId: z.string().optional(),
     area: z.enum(['cijin', 'gushan', 'harbor']).default('cijin'),
+    about: z.string().optional(),
     operator: z.object({ name: z.string(), url: z.string().url() }).optional(),
     rating: z.object({
       value: z.number().min(1).max(5),
