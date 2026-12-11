@@ -17,6 +17,16 @@ const d = item.data;
 const mapQuery = new URLSearchParams({ api: '1', query: `${d.name} ${d.address ?? '高雄市'}` });
 if (d.mapPlaceId) mapQuery.set('query_place_id', d.mapPlaceId);
 const mapUrl = `https://www.google.com/maps/search/?${mapQuery}`;
+const stayAreas = {
+  cijin: '想在海邊看完夕陽後直接休息，可住旗津輪渡站或廟前路周邊。隔天有市區行程時，可住鼓山輪渡站或哈瑪星捷運站附近，先核對往返船班。',
+  gushan: '想走訪港邊古蹟，可住哈瑪星捷運站與鼓山輪渡站之間。行程另有壽山或市中心時，可選有捷運轉乘的鹽埕埔一帶。',
+  harbor: '以駁二倉庫和愛河散步為主，可住鹽埕埔站周邊。以會展、音樂活動或圖書館為主，可依會場位置在真愛碼頭側或三多商圈附近選住宿。',
+};
+const stayAdvice = item.id === 'hongmaogang-cultural-park'
+  ? '搭文化遊艇時，可按實際登船地點選住宿。從小港陸路前往時，以小港捷運站一帶為轉乘起點，往返園區的交通另外安排。'
+  : item.id === 'zhongzhou-ferry-terminal'
+    ? '想一早搭前鎮—中洲渡輪，可按當天的出發碼頭選住宿。住旗津老街一帶時，另留從老街到中洲的島內交通時間。'
+    : stayAreas[d.area as keyof typeof stayAreas] ?? stayAreas.cijin;
 const { Content } = await render(item);
 
 const crumbs = [
@@ -39,7 +49,6 @@ const jsonLd = [
     ...(d.image && { image: abs(d.image) }),
     ...(d.address && { address: { '@type': 'PostalAddress', streetAddress: d.address, addressCountry: 'TW' } }),
     ...(d.latitude && d.longitude && { geo: { '@type': 'GeoCoordinates', latitude: d.latitude, longitude: d.longitude } }),
-    ...(d.openingHours && { openingHours: d.openingHours }),
     ...(d.admission === '免費' && { isAccessibleForFree: true }),
   },
   ...(faqJsonLd ? [faqJsonLd] : []),
@@ -73,6 +82,16 @@ const jsonLd = [
       aspect="3/2"
     />}
 
+    {d.guide && (
+      <section class="prose-cijin mt-8">
+        <h2>探索{d.name}</h2>
+        <p>{d.about}</p>
+        <h2>遊覽建議</h2>
+        <p>{d.guide.tips}</p>
+
+      </section>
+    )}
+
     {d.quickAnswer && (
       <div class="mt-6">
         <QuickAnswer question={`${d.name}值得去嗎？`}>{d.quickAnswer}</QuickAnswer>
@@ -86,27 +105,52 @@ const jsonLd = [
           管理與營運：
           <a href={d.operator.url} class="text-sea-700 underline">{d.operator.name}</a>
         </p>
-        {d.about && <p class="mt-2 leading-relaxed text-ink-700">{d.about}</p>}
+
       </section>
     )}
 
     <div class="mt-6">
       <PlaceFacts
-        openingHours={d.openingHours}
-        admission={d.admission}
+        name={d.name}
+        operator={d.operator?.name}
         address={d.address}
         suggestedDuration={d.suggestedDuration}
         distanceFromFerry={d.distanceFromFerry}
-        walkTime={d.walkTime}
         slope={d.slope}
         accessibility={d.accessibility}
         bestTime={d.bestTime}
       />
     </div>
 
-    <div class="prose-cijin mt-8 max-w-none">
+    <section class="prose-cijin mt-8">
+      <h2>開放時間</h2>
+      <p>{d.openingHours}</p>
+      <h2>門票價格</h2>
+      {d.admission && <p>{d.admission}</p>}
+      {d.guide?.ticketUrl && <p><a href={d.guide.ticketUrl}>場地方參觀與票務資訊</a></p>}
+      <h2>交通方式</h2>
+      <p>{d.walkTime}</p>
+      {d.guide?.walk && <p>{d.guide.walk}</p>}
+    </section>
+
+    <section class="prose-cijin mt-8 max-w-none">
+      <h2>景點特色與觀察重點</h2>
       <Content />
-    </div>
+    </section>
+
+    {d.guide && (
+      <section class="prose-cijin mt-8">
+        <h2>遊覽路線</h2>
+        <ol>{d.guide.route.map((step: string) => <li>{step}</li>)}</ol>
+        {d.guide.next && <p>順遊 <a href={d.guide.next.href}>{d.guide.next.name}</a></p>}
+        <h2>遊覽須知</h2>
+        <p>{d.guide.notice}</p>
+        <h2>拍照機位</h2>
+        <p>{d.guide.viewpoint}</p>
+        <h2>住宿建議</h2>
+        <p>{stayAdvice}</p>
+      </section>
+    )}
 
     {d.faq?.length && (
       <section class="prose-cijin mt-8">
@@ -129,6 +173,11 @@ const jsonLd = [
         </p>
       )}
       <a href={mapUrl}>前往 Google 地圖查看{d.name}的評價</a>
+    </section>
+    <section class="prose-cijin mt-8">
+      <h2>交通指南</h2>
+      <p>{d.address}</p>
+      <a href={mapUrl}>在 Google 地圖搜尋{d.name}</a>
     </section>
     <SourceList sources={d.sources} lastChecked={d.lastChecked} />
 

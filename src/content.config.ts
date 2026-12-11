@@ -24,6 +24,15 @@ const attractions = defineCollection({
     mapPlaceId: z.string().optional(),
     area: z.enum(['cijin', 'gushan', 'harbor']).default('cijin'),
     about: z.string().optional(),
+    guide: z.object({
+      tips: z.string(),
+      walk: z.string().optional(),
+      route: z.array(z.string()).min(3),
+      notice: z.string(),
+      viewpoint: z.string(),
+      next: z.object({ name: z.string(), href: z.string() }).optional(),
+      ticketUrl: z.string().url().optional(),
+    }).optional(),
     operator: z.object({ name: z.string(), url: z.string().url() }).optional(),
     rating: z.object({
       value: z.number().min(1).max(5),
