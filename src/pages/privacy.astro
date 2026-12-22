@@ -1,0 +1,39 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const crumbs = [
+  { name: '首頁', href: '/' },
+  { name: '隱私與 Cookie 說明', href: '/privacy/' },
+];
+---
+<BaseLayout
+  title="隱私與 Cookie 說明"
+  description="了解旗津老街的網站流量分析，以及前往 Viator 預訂時的合作連結與資料處理方式。"
+  breadcrumbs={crumbs}
+>
+  <div class="mx-auto max-w-3xl px-4 py-8">
+    <h1 class="text-3xl font-bold text-harbor-900">隱私與 Cookie 說明</h1>
+
+    <div class="prose-cijin mt-6 max-w-none">
+      <h2>網站流量分析</h2>
+      <p>
+        頁面載入時會啟用 Google Analytics 4（GA4）來統計瀏覽量及使用情況。
+        GA4 可能在本站網域設定 <code>_ga</code> 等第一方 Cookie，用來區分瀏覽者和瀏覽工作階段。
+        你可以透過瀏覽器設定限制或刪除 Cookie。詳情請見
+        <a href="https://support.google.com/analytics/answer/11397207?hl=zh-Hant">Google 的 GA4 Cookie 說明</a>。
+      </p>
+
+      <h2>Viator 合作連結與付款</h2>
+      <p>
+        標有「贊助推薦」的 Viator 連結會在你點選後開啟 Viator 網站。連結帶有合作夥伴與活動識別參數，
+        Viator 可能在其網站使用 Cookie，辨識符合條件的預訂是否來自本站，本站可能因此獲得佣金。
+        合作連結本身在本站不會設定 Viator Cookie。
+      </p>
+      <p>
+        預訂及付款在 Viator 網站獨立完成。你填寫的聯絡及付款資料由 Viator 依其政策處理，
+        本站不收取款項，也不透過合作連結收集付款資料。詳情請見
+        <a href="https://www.viator.com/support/privacyPolicy">Viator 的隱私與 Cookie 政策</a>。
+      </p>
+    </div>
+  </div>
+</BaseLayout>
