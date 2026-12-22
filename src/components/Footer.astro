@@ -38,7 +38,15 @@ const year = new Date().getFullYear();
       <p class="text-harbor-300">
         © {year} 旗津老街（Cijinlaojie.com）．{SITE.englishName}
       </p>
-      <a href="/credits/" class="underline underline-offset-2 hover:text-white">圖片來源與授權</a>
+      <div class="flex flex-wrap items-center gap-3">
+        <a href="/credits/" class="underline underline-offset-2 hover:text-white">圖片來源與授權</a>
+        <a href="/privacy/" class="underline underline-offset-2 hover:text-white">隱私與 Cookie 說明</a>
+        {SITE.ga4Id && (
+          <button id="analytics-settings" type="button" hidden aria-controls="analytics-consent" aria-expanded="false" class="cursor-pointer underline underline-offset-2 hover:text-white">
+            Cookie 設定
+          </button>
+        )}
+      </div>
     </div>
   </div>
 </footer>

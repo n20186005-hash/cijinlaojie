@@ -1,0 +1,118 @@
+---
+interface Props {
+  measurementId: string;
+}
+
+const { measurementId } = Astro.props;
+---
+<section id="analytics-consent" hidden aria-labelledby="analytics-heading" class="border-b border-sand-200 bg-white">
+  <div class="mx-auto max-w-6xl px-4 py-4">
+    <h2 id="analytics-heading" class="font-bold text-harbor-900">網站分析 Cookie</h2>
+    <p class="mt-1 text-sm text-ink-700">
+      只有在你同意後，我們才會使用 Google Analytics 統計網站使用情況。
+      <a href="/privacy/" class="text-sea-700 underline underline-offset-2">隱私與 Cookie 說明</a>
+    </p>
+    <div class="mt-3 flex flex-wrap gap-2">
+      <button id="analytics-reject" type="button" class="min-h-[44px] cursor-pointer rounded-lg border border-sea-700 px-3 text-sm font-semibold text-sea-700 focus-visible:outline-2 focus-visible:outline-offset-2">
+        拒絕分析
+      </button>
+      <button id="analytics-accept" type="button" class="min-h-[44px] cursor-pointer rounded-lg border border-sea-700 px-3 text-sm font-semibold text-sea-700 focus-visible:outline-2 focus-visible:outline-offset-2">
+        同意分析
+      </button>
+    </div>
+  </div>
+</section>
+
+<script is:inline define:vars={{ measurementId }}>
+  const storageKey = 'cijin-analytics-consent';
+  const disableKey = `ga-disable-${measurementId}`;
+  const panel = document.getElementById('analytics-consent');
+  const rejectButton = document.getElementById('analytics-reject');
+  let returnFocus = false;
+  let tagLoaded = false;
+
+  function readChoice() {
+    try {
+      return localStorage.getItem(storageKey);
+    } catch {
+      return null;
+    }
+  }
+
+  function clearAnalyticsCookies() {
+    for (const name of ['_ga', `_ga_${measurementId.slice(2)}`]) {
+      const expired = `${name}=; Max-Age=0; Path=/`;
+      document.cookie = expired;
+      if (location.hostname.endsWith('.cijinlaojie.com') || location.hostname === 'cijinlaojie.com') {
+        document.cookie = `${expired}; Domain=cijinlaojie.com`;
+      }
+      document.cookie = `${expired}; Domain=${location.hostname}`;
+    }
+  }
+
+  function applyChoice(choice) {
+    window[disableKey] = choice !== 'accepted';
+    if (choice !== 'accepted') {
+      clearAnalyticsCookies();
+      if (tagLoaded) window.location.reload();
+      return;
+    }
+    if (tagLoaded) return;
+
+    tagLoaded = true;
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { window.dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', measurementId);
+
+    const tag = document.createElement('script');
+    tag.async = true;
+    tag.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(measurementId)}`;
+    document.head.append(tag);
+  }
+
+  const initialChoice = readChoice();
+  panel.hidden = initialChoice === 'accepted' || initialChoice === 'rejected';
+  applyChoice(initialChoice);
+
+  window.addEventListener('DOMContentLoaded', () => {
+    const settings = document.getElementById('analytics-settings');
+    settings.hidden = false;
+    settings.setAttribute('aria-expanded', String(!panel.hidden));
+
+    settings.addEventListener('click', () => {
+      returnFocus = true;
+      panel.hidden = false;
+      settings.setAttribute('aria-expanded', 'true');
+      rejectButton.focus();
+    });
+
+    function choose(choice) {
+      try {
+        localStorage.setItem(storageKey, choice);
+      } catch {
+        // The choice still applies to the current page when storage is unavailable.
+      }
+      panel.hidden = true;
+      settings.setAttribute('aria-expanded', 'false');
+      if (returnFocus) settings.focus();
+      returnFocus = false;
+      applyChoice(choice);
+    }
+    rejectButton.addEventListener('click', () => choose('rejected'));
+    document.getElementById('analytics-accept').addEventListener('click', () => choose('accepted'));
+
+    function syncChoice() {
+      const choice = readChoice();
+      panel.hidden = choice === 'accepted' || choice === 'rejected';
+      settings.setAttribute('aria-expanded', String(!panel.hidden));
+      applyChoice(choice);
+    }
+    window.addEventListener('storage', (event) => {
+      if (event.key === storageKey || event.key === null) syncChoice();
+    });
+    window.addEventListener('pageshow', (event) => {
+      if (event.persisted) syncChoice();
+    });
+  });
+</script>
