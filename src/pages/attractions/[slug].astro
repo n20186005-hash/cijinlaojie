@@ -1,4 +1,5 @@
 ---
+import { routes, stops } from '../../data/cijinRoutes';
 import { getCollection, render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Pic from '../../components/Pic.astro';
@@ -14,6 +15,7 @@ export async function getStaticPaths() {
 
 const { item } = Astro.props;
 const d = item.data;
+const routeLinks = routes.filter(r => r.legs.some(([n]) => stops[n-1][0] === item.id));
 const mapQuery = new URLSearchParams({ api: '1', query: `${d.name} ${d.address ?? '高雄市'}` });
 if (d.mapPlaceId) mapQuery.set('query_place_id', d.mapPlaceId);
 const mapUrl = `https://www.google.com/maps/search/?${mapQuery}`;
@@ -25,7 +27,7 @@ const stayAreas = {
 const stayAdvice = item.id === 'hongmaogang-cultural-park'
   ? '搭文化遊艇時，可按實際登船地點選住宿。從小港陸路前往時，以小港捷運站一帶為轉乘起點，往返園區的交通另外安排。'
   : item.id === 'zhongzhou-ferry-terminal'
-    ? '想一早搭前鎮—中洲渡輪，可按當天的出發碼頭選住宿。住旗津老街一帶時，另留從老街到中洲的島內交通時間。'
+    ? '停航期間可住旗津老街一帶，另留北返旗津輪渡站搭船或走過港隧道的交通時間；勿以中洲渡輪安排住宿。'
     : stayAreas[d.area as keyof typeof stayAreas] ?? stayAreas.cijin;
 const { Content } = await render(item);
 
@@ -207,6 +209,7 @@ const jsonLd = [
 
     <div class="mt-8 flex flex-wrap gap-3">
       <a href="/attractions/" class="text-sm font-semibold text-sea-700 hover:text-sea-500">← 所有旗津景點</a>
+      {routeLinks.map(r => <a class="text-sm font-semibold text-sea-700 underline" href={`/cijin-routes/#${r.id}`}>旗津{r.theme}線地圖 →</a>)}
       <a href="/map/" class="text-sm font-semibold text-sea-700 hover:text-sea-500">旗津實用地圖 →</a>
     </div>
   </article>

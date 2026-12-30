@@ -1,0 +1,85 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { faqPageJsonLd } from '../lib/seo';
+import { routes, stops } from '../data/cijinRoutes';
+
+const crumbs = [{ name: '首頁', href: '/' }, { name: '旗津主題路線', href: '/cijin-routes/' }];
+const faq = [
+  { q: '第一次到旗津，只有兩小時怎麼排？', a: '從旗津輪渡站出發，走親子線到天后宮與海水浴場。若兩小時還得含鼓山往返，先看回船隊伍，必要時在廟埕折返。' },
+  { q: '不租車也能看海嗎？', a: '可以。生態線從沙灘一路步行到貝殼館。想看風車又不騎車，可直接搭車到風車公園，把漁港留到平日。' },
+  { q: '彩虹教堂適合等夕陽嗎？', a: '高雄旅遊網列出的開放時間到下午四點。想拍拱門就早點去，夕陽另選海岸公園開放步道。' },
+  { q: '中洲輪渡站能搭回鼓山嗎？', a: '不能。中洲只安排站外觀景，請搭車北返旗津輪渡站，再搭船回鼓山。前鎮—中洲航線公告於 2026 年 12 月 15 日至 2027 年 2 月 2 日停航，2 月 3 日起仍須查最新營運公告確認是否復航。' },
+];
+const line = (ids: number[]) => ids.map(n => stops[n - 1].slice(2).join(',')).join(' ');
+const labels = [[22,5],[22,5],[22,5],[22,5],[22,5],[22,5],[22,5],[-20,5],[-20,5],[0,-24],[-21,5],[-21,5]];
+---
+<BaseLayout title="旗津景點地圖與五條主題路線｜交通、停留時間與預約" description="旗津老街出發，選人文、生態、濱海、親子或中洲聚落路線。按圖例編號查每站走法、參觀時間與回程碼頭，挑一條適合你的路線。" breadcrumbs={crumbs} jsonLd={[faqPageJsonLd(faq)]}>
+  <article class="mx-auto max-w-5xl px-4 py-8 text-ink-700 leading-relaxed">
+    <h1 class="text-3xl font-bold text-harbor-900">旗津五條主題路線地圖：從老街到中洲漁村</h1>
+    <p class="my-4">從老街出發，可走旗后山人文線、海岸生態線、濱海單車線或親子散步線。想往南探訪中洲聚落，記得先安排回程車。中洲只在陸上觀景，搭船回鼓山請到旗津輪渡站。看圖上的編號，便能分清哪些站可步行、哪一段要找車。</p>
+    <div class="grid items-center gap-5 md:grid-cols-2">
+      <figure>
+        <svg viewBox="0 0 340 522" width="340" height="522" class="mx-auto h-auto w-full max-w-md rounded-xl" role="img" aria-labelledby="island-title island-desc">
+          <title id="island-title">旗津主題路線與十二站位置示意</title>
+          <desc id="island-desc">北端是旗后山與旗津輪渡站。沿西南側海岸往東南至風車公園，再往港側接漁港與中洲。第 12 站僅在站外觀景，回鼓山需搭車返回第 3 站乘船。各線順序見圖例。</desc>
+          <rect width="340" height="522" fill="#d8eff1"/>
+          <path d="M9 66 Q21 1 110 24 L195 33 Q211 101 196 156 T271 314 L323 522 H216 Q155 426 96 339 T42 169 Q0 124 9 66" fill="#fff3d8" stroke="#ba9972" stroke-width="2"/>
+          <path d="M11 235q8 -6 16 0t16 0m-25 9q8 -6 16 0t16 0M250 197q8 -6 16 0t16 0m-22 9q8 -6 16 0t16 0" fill="none" stroke="#388591" stroke-width="2"/>
+          <g fill="#19485a" font-size="15" text-anchor="middle"><text x="309" y="26">北</text><path d="M309 32l-7 21 7-4 7 4Z"/><text x="34" y="222">外海</text><text x="270" y="183">高雄港</text></g>
+          {routes.map(r => <polyline points={line(r.legs.map(l => l[0]))} fill="none" stroke={r.color} stroke-width="4" stroke-linecap="round" stroke-dasharray="6 7"/>)}
+          {stops.map(([,name,x,y], i) => (
+            <g transform={`translate(${x} ${y})`} font-weight="700" text-anchor="middle">
+              <circle r="15" fill="#13394a" stroke="white" stroke-width="2"/>
+              <text y="5" font-size="14" fill="white">{i+1}</text>
+              <text x={labels[i][0]} y={labels[i][1]} fill="#13394a" font-size="14" stroke="#fffaf0" stroke-width="4" paint-order="stroke" text-anchor={labels[i][0] < 0 ? 'end' : labels[i][0] ? 'start' : 'middle'}>{name.replace(/^旗津(?!輪)/,'')}</text>
+            </g>
+          ))}
+        </svg>
+        <figcaption class="mt-2 text-center text-sm">方位示意，非等比例。第 12 站僅供陸上觀景，回鼓山請搭車到第 3 站轉船。點選圖例查看走法。</figcaption>
+      </figure>
+      <nav aria-label="五線圖例" class="grid gap-3">
+        {routes.map(r => <a href={`#${r.id}`} class="rounded-xl border border-sand-200 bg-white p-3 shadow-sm hover:underline">
+          <strong style={{color:r.color}}><span aria-hidden="true">┄┄ </span>{r.theme} · {r.time}</strong>
+          <span class="block">{r.legs.map(([n]) => n + ' ' + stops[n-1][1]).join(' → ')}</span>
+        </a>)}
+      </nav>
+    </div>
+    <p class="mt-6">各線為規劃估時，含文中回程與短休息，不含正餐。除親子線從鼓山出發，其餘從旗津輪渡站算起。找廁所或停車位請開<a href="/map/">實用地圖</a>，按時數安排行程可看<a href="/itinerary/">行程規劃</a>。</p>
+    {routes.map(r => (
+      <section id={r.id} class="mt-8 scroll-mt-24 rounded-xl border border-sand-200 bg-white p-4 sm:p-6">
+        <h2 class="text-xl font-bold" style={{color:r.color}}>{r.theme}線｜{r.title}</h2>
+        <p class="mt-2"><strong>{r.time}</strong> · {r.intro}</p>
+        <ol class="my-4 grid gap-4">
+          {r.legs.map(([n, detail]) => {
+            const [slug, name] = stops[n-1];
+            return <li><a href={`/${slug === 'cijin-terminal' ? 'ferry' : 'attractions'}/${slug}/`} class="font-bold">{n} · {name}</a><p>{detail}</p></li>;
+          })}
+        </ol>
+        <p class="rounded-lg bg-sand-100 p-3">{r.tip}</p>
+        {r.id === 'heritage' && <aside class="mt-5 border-t border-sand-200 pt-4">
+          <h3 class="text-lg font-bold text-harbor-900">還要跑高雄市區？可另選一日包車</h3>
+          <p>只走這三站可自行搭渡輪、步行，砲台與隧道都免費。若同日還想去蓮池潭等市區景點，可先確認接送與停留時間。Viator 約 8 小時的 A 線建議停靠星空隧道和旗后砲台，天后宮需另問，實際停靠請向業者確認。</p>
+          <p class="mt-3 text-sm font-semibold">贊助連結｜透過下方連結預訂，本站可能獲得佣金。</p>
+          <a class="booking mt-2 flex min-h-[64px] w-full items-center justify-center rounded-lg bg-sea-700 px-4 py-3 text-center text-lg font-bold text-white hover:bg-harbor-900" href="https://www.viator.com/en-GB/tours/Kaohsiung/Kaohsiung-Area-Classic-Tour/d4676-227682P12?pid=P00339361&amp;mcid=42383&amp;medium=link&amp;campaign=cijinlaojie-kaohsiung-city-tour" rel="sponsored">查看高雄市區包車方案｜Viator</a>
+          <p class="mt-2 text-sm">預訂與付款由 Viator 處理。<a href="/privacy/">隱私與 Cookie 說明</a></p>
+        </aside>}
+      </section>
+    ))}
+    <section class="prose-cijin mt-8">
+      <h2>出發前先查什麼？</h2>
+      <ul>
+        <li>夏天把爬坡與騎車排在早上，正午進館。假日多留一班船的時間，遇強風先查停航公告。<a href="https://kcs.kcg.gov.tw/Content_List.aspx?n=CEB8223A978AD32D">鼓山往返旗津</a>可用零錢或悠遊卡、一卡通。</li>
+        <li><a href="https://kcs.kcg.gov.tw/News_Content.aspx?n=B8189ECAC5742446&amp;s=252C2139A49C872F&amp;sms=798DFFA0BED7EADB">高雄市輪船公司公告</a>，前鎮—中洲航線因躉船整修，2026 年 12 月 15 日至 2027 年 2 月 2 日暫停營運。2027 年 2 月 3 日起仍須查詢該公司最新消息，確認是否復航，勿只看一般班表。</li>
+        <li>出發當天查高雄旅遊網的<a href="https://khh.travel/zh-tw/attractions/detail/259/">砲台</a>、<a href="https://khh.travel/zh-tw/attractions/detail/117/">隧道點燈</a>、<a href="https://khh.travel/zh-tw/attractions/detail/230/">貝殼館休館日</a>、<a href="https://khh.travel/zh-tw/attractions/detail/275/">彩虹教堂</a>和<a href="https://khh.travel/zh-tw/attractions/detail/118/">漁港開放時間</a>。包車先問清接送點與超時費再付款。</li>
+        <li>海外旅客行前依護照確認簽證，離線存好保險、證件副本、電子行程與旗津往鼓山的航班資訊。先測試漫遊或 eSIM，常見插頭為兩扁腳，確認設備可用 110V。攤位備小額現金，餐廳先問刷卡與服務費，再決定是否另給小費。</li>
+        <li>入廟衣著整齊，拍人先詢問。人多時收好隨身物品。海邊只在公告開放時段及指定區域戲水。臺灣報警 110、消防救護 119，詳見<a href="https://www.tad.gov.tw/m1.aspx?sNo=0001064">觀光署實用資訊</a>。</li>
+      </ul>
+      <h2>常見問題</h2>
+      {faq.map(({q,a}) => <details class="border-b border-sand-200 py-3"><summary class="cursor-pointer font-semibold">{q}</summary><p>{a}</p></details>)}
+    </section>
+  </article>
+</BaseLayout>
+<style>
+  article a:not(.booking):not(.shadow-sm) { color: var(--color-sea-700); text-decoration: underline; text-underline-offset: 3px; }
+  article :is(a, summary):focus-visible { outline: 3px solid #903316; outline-offset: 3px; }
+</style>
